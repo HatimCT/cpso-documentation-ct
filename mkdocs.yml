@@ -1,0 +1,74 @@
+site_name: CPSO Platform Documentation
+site_description: Client documentation for the California Private Security Organization (CPSO) website platform
+site_author: Coalition Technologies
+# Update after creating the GitHub repo (project Pages URL):
+# site_url: https://YOUR-GITHUB-USERNAME.github.io/documentation/
+# repo_url: https://github.com/YOUR-GITHUB-USERNAME/documentation
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.integrate
+
+nav:
+  - Home: index.md
+  - Platform Overview:
+      - Getting Started: getting-started.md
+      - User Roles & Access: user-roles.md
+      - System Architecture: architecture.md
+  - Features:
+      - Dashboards: features/dashboards.md
+      - Global Guard Lookup: features/global-lookup.md
+      - Guard–Agency Mapping: features/guard-mapping.md
+      - Reviews & Ratings: features/reviews-ratings.md
+      - Documents & Certificates: features/documents-certificates.md
+      - Messaging: features/messaging.md
+      - Training (LearnDash): features/training.md
+      - Job Listings: features/job-listings.md
+      - Subscriptions (PMPro): features/subscriptions.md
+      - Notifications & Email: features/notifications-email.md
+  - Technical Reference:
+      - File & Code Map: technical/file-reference.md
+      - Database Tables: technical/database.md
+      - REST API: technical/api.md
+      - Theme Customizations: technical/theme.md
+  - Project History:
+      - Original Scope of Work: project/scope-of-work.md
+      - Completed Enhancements: project/completed-tasks.md
+      - Pending / Future Work: project/pending-work.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - tables
+  - toc:
+      permalink: true
+
+plugins:
+  - search
+
+extra:
+  generator: false
