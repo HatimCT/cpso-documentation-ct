@@ -1,9 +1,9 @@
 site_name: CPSO Platform Documentation
 site_description: Client documentation for the California Private Security Organization (CPSO) website platform
 site_author: Coalition Technologies
-# Update after creating the GitHub repo (project Pages URL):
-# site_url: https://YOUR-GITHUB-USERNAME.github.io/documentation/
-# repo_url: https://github.com/YOUR-GITHUB-USERNAME/documentation
+site_url: https://hatimct.github.io/cpso-documentation-ct/
+repo_url: https://github.com/HatimCT/cpso-documentation-ct
+repo_name: HatimCT/cpso-documentation-ct
 
 theme:
   name: material

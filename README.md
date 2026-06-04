@@ -9,7 +9,7 @@ Built with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/).
 After pushing this repo to GitHub and enabling Pages, the docs will be available at:
 
 ```
-https://<your-github-username>.github.io/documentation/
+https://hatimct.github.io/cpso-documentation-ct/
 ```
 
 ## Local preview
@@ -25,11 +25,11 @@ Open [http://127.0.0.1:8000](http://127.0.0.1:8000).
 
 ## Deploy to GitHub Pages
 
-1. Create a new GitHub repository named `documentation`.
+1. Repository: [HatimCT/cpso-documentation-ct](https://github.com/HatimCT/cpso-documentation-ct)
 2. Push this folder:
 
 ```bash
-git remote add origin git@github.com:<your-github-username>/documentation.git
+git remote add origin git@github.com:HatimCT/cpso-documentation-ct.git
 git push -u origin main
 ```
 
