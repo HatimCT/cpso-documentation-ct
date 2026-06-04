@@ -1,0 +1,2025 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Client documentation for the California Private Security Organization (CPSO) website platform">
+      
+      
+        <meta name="author" content="Coalition Technologies">
+      
+      
+        <link rel="canonical" href="https://hatimct.github.io/cpso-documentation-ct/technical/file-reference/">
+      
+      
+        <link rel="prev" href="../../features/notifications-email/">
+      
+      
+        <link rel="next" href="../database/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>File & Code Map - CPSO Platform Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#file-code-map" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="CPSO Platform Documentation" class="md-header__button md-logo" aria-label="CPSO Platform Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            CPSO Platform Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              File & Code Map
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/HatimCT/cpso-documentation-ct" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    HatimCT/cpso-documentation-ct
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../getting-started/" class="md-tabs__link">
+          
+  
+  
+  Platform Overview
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../features/dashboards/" class="md-tabs__link">
+          
+  
+  
+  Features
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="./" class="md-tabs__link">
+          
+  
+  
+  Technical Reference
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../project/scope-of-work/" class="md-tabs__link">
+          
+  
+  
+  Project History
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="CPSO Platform Documentation" class="md-nav__button md-logo" aria-label="CPSO Platform Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    CPSO Platform Documentation
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/HatimCT/cpso-documentation-ct" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    HatimCT/cpso-documentation-ct
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Platform Overview
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Platform Overview
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../getting-started/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../user-roles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User Roles & Access
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../architecture/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    System Architecture
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Features
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Features
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/dashboards/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dashboards
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/global-lookup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Global Guard Lookup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/guard-mapping/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Guard–Agency Mapping
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/reviews-ratings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reviews & Ratings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/documents-certificates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Documents & Certificates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/messaging/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Messaging
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/training/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Training (LearnDash)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/job-listings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Job Listings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/subscriptions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Subscriptions (PMPro)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/notifications-email/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notifications & Email
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Technical Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Technical Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    File & Code Map
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    File & Code Map
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#plugin-root" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Plugin Root
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#core-classes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Core Classes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#provider-data-layer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Provider / Data Layer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#feature-file-map" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Feature → File Map
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Feature → File Map">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#dashboards-routing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dashboards &amp; Routing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#global-lookup" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Global Lookup
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#guard-mapping" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Guard Mapping
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reviews-ratings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reviews &amp; Ratings
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#documents-certificates" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Documents &amp; Certificates
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#messaging" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Messaging
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#subscriptions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Subscriptions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#guard-profile" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Guard Profile
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#theme-files-ct-theme" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Theme Files (ct-theme)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#template-override-mechanism" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Template Override Mechanism
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../database/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Database Tables
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    REST API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../theme/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Theme Customizations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Project History
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Project History
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../project/scope-of-work/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Original Scope of Work
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../project/completed-tasks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Completed Enhancements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../project/pending-work/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pending / Future Work
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="file-code-map">File &amp; Code Map<a class="headerlink" href="#file-code-map" title="Permanent link">&para;</a></h1>
+<p>This reference maps each platform feature to the PHP classes, templates, and assets that implement it.</p>
+<h2 id="plugin-root">Plugin Root<a class="headerlink" href="#plugin-root" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code>wp-content/plugins/cpso-plugin/
+├── cpso-security-plugin.php          # Plugin entry point, constants, activation hooks
+├── includes/                        # All PHP business logic
+├── templates/                       # Dashboard UI templates (PHP)
+├── public/
+│   ├── js/cpso-public.js           # Frontend AJAX, messaging, search UI
+│   └── css/
+│       ├── cpso-dashboard.css      # Dashboard-specific styles
+│       └── cpso-responsive-fixes.css
+└── vendor/                          # Composer autoloader (Cloudinary SDK)
+</code></pre></div>
+<h2 id="core-classes">Core Classes<a class="headerlink" href="#core-classes" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Class</th>
+<th>Responsibility</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>includes/class-cpso-plugin.php</code></td>
+<td><code>CPSO_Security_Plugin</code></td>
+<td>Plugin bootstrap, shortcode routing, REST API, DB table creation, access control, cron scheduling</td>
+</tr>
+<tr>
+<td><code>includes/class-cpso-guard.php</code></td>
+<td><code>CPSO_Security_Plugin_Guard</code></td>
+<td>All guard-specific logic: profile, certs, mapping, messaging, notifications</td>
+</tr>
+<tr>
+<td><code>includes/class-cpso-agency.php</code></td>
+<td><code>CPSO_Security_Plugin_Agency</code></td>
+<td>All agency-specific logic: guard management, ratings, training, messaging</td>
+</tr>
+<tr>
+<td><code>includes/class-cpso-staff.php</code></td>
+<td><code>CPSO_Security_Plugin_Staff</code></td>
+<td>All staff-specific logic: document review, review moderation, guard assignment</td>
+</tr>
+<tr>
+<td><code>includes/class-cpso-reviews.php</code></td>
+<td><code>CPSO_Reviews</code></td>
+<td>Review CRUD, weighted scoring, review emails</td>
+</tr>
+<tr>
+<td><code>includes/class-cpso-settings.php</code></td>
+<td><code>CPSO_Settings</code></td>
+<td>Admin settings page (PMPro level IDs)</td>
+</tr>
+<tr>
+<td><code>includes/class-cpso-pmpro-custom-fields.php</code></td>
+<td><code>CPSO_PMPro_Custom_Fields</code></td>
+<td>PMPro checkout field customization</td>
+</tr>
+<tr>
+<td><code>includes/class-cpso-loader.php</code></td>
+<td><code>CPSO_Security_Plugin_Loader</code></td>
+<td>WordPress hook/action registrar</td>
+</tr>
+<tr>
+<td><code>includes/class-cpso-activator.php</code></td>
+<td><code>CPSO_Security_Plugin_Activator</code></td>
+<td>Plugin activation: roles, pages, tables</td>
+</tr>
+<tr>
+<td><code>includes/class-cpso-deactivator.php</code></td>
+<td><code>CPSO_Security_Plugin_Deactivator</code></td>
+<td>Plugin deactivation cleanup</td>
+</tr>
+<tr>
+<td><code>includes/class-cpso-i18n.php</code></td>
+<td><code>CPSO_Security_Plugin_i18n</code></td>
+<td>Translation/internationalization</td>
+</tr>
+<tr>
+<td><code>includes/class-cpso-company.php</code></td>
+<td><code>CPSO_Security_Plugin_Company</code></td>
+<td>Legacy company alias (deprecated)</td>
+</tr>
+<tr>
+<td><code>includes/download-proxy.php</code></td>
+<td>—</td>
+<td>Secure Cloudinary document download proxy</td>
+</tr>
+</tbody>
+</table>
+<h2 id="provider-data-layer">Provider / Data Layer<a class="headerlink" href="#provider-data-layer" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Class</th>
+<th>Responsibility</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>includes/Providers/InternalGuardProvider.php</code></td>
+<td><code>InternalGuardProvider</code></td>
+<td>Query registered WordPress guard users for Global Lookup</td>
+</tr>
+<tr>
+<td><code>includes/Providers/ExternalGuardProvider.php</code></td>
+<td><code>ExternalGuardProvider</code></td>
+<td>Query BSIS CSV import table for Global Lookup</td>
+</tr>
+<tr>
+<td><code>includes/Providers/InternalGuardObjectProvider.php</code></td>
+<td><code>InternalGuardObjectProvider</code></td>
+<td>Object-level internal guard data provider</td>
+</tr>
+<tr>
+<td><code>includes/Classes/InternalGuardResult.php</code></td>
+<td><code>InternalGuardResult</code></td>
+<td>DTO: normalizes internal guard data for display</td>
+</tr>
+<tr>
+<td><code>includes/Classes/ExternalGuardResult.php</code></td>
+<td><code>ExternalGuardResult</code></td>
+<td>DTO: normalizes external/BSIS guard data for display</td>
+</tr>
+<tr>
+<td><code>includes/Interfaces/GuardResultInterface.php</code></td>
+<td><code>GuardResultInterface</code></td>
+<td>Interface for guard result objects</td>
+</tr>
+<tr>
+<td><code>includes/Interfaces/GuardDataSourceInterface.php</code></td>
+<td><code>GuardDataSourceInterface</code></td>
+<td>Interface for guard data providers</td>
+</tr>
+</tbody>
+</table>
+<h2 id="feature-file-map">Feature → File Map<a class="headerlink" href="#feature-file-map" title="Permanent link">&para;</a></h2>
+<h3 id="dashboards-routing">Dashboards &amp; Routing<a class="headerlink" href="#dashboards-routing" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Primary File</th>
+<th>Template(s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Guard dashboard routing</td>
+<td><code>class-cpso-plugin.php</code> → <code>render_guard_dashboard_shortcode()</code></td>
+<td><code>templates/guard/*</code></td>
+</tr>
+<tr>
+<td>Agency dashboard routing</td>
+<td><code>class-cpso-plugin.php</code> → <code>render_agency_dashboard_shortcode()</code></td>
+<td><code>templates/agency/*</code></td>
+</tr>
+<tr>
+<td>Staff dashboard routing</td>
+<td><code>class-cpso-plugin.php</code> → <code>render_staff_dashboard_shortcode()</code></td>
+<td><code>templates/staff/*</code></td>
+</tr>
+<tr>
+<td>Dashboard page wrapper</td>
+<td><code>templates/cpso-dashboard-template.php</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Dashboard access control</td>
+<td><code>class-cpso-plugin.php</code> → <code>cpso_dashboard_access_control()</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Login redirect</td>
+<td><code>class-cpso-plugin.php</code> → <code>cpso_login_redirect()</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>WP Admin block</td>
+<td><code>class-cpso-plugin.php</code> → <code>cpso_block_wp_admin_access()</code></td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3 id="global-lookup">Global Lookup<a class="headerlink" href="#global-lookup" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>File</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Public homepage search</td>
+<td><code>templates/homepage/global-lookup.php</code></td>
+</tr>
+<tr>
+<td>Agency search UI</td>
+<td><code>templates/agency/dashboard-global-lookup.php</code></td>
+</tr>
+<tr>
+<td>Agency guard detail</td>
+<td><code>templates/agency/dashboard-global-lookup-details.php</code></td>
+</tr>
+<tr>
+<td>Staff search UI</td>
+<td><code>templates/staff/dashboard-global-lookup.php</code></td>
+</tr>
+<tr>
+<td>Internal guard queries</td>
+<td><code>includes/Providers/InternalGuardProvider.php</code></td>
+</tr>
+<tr>
+<td>BSIS/CSV guard queries</td>
+<td><code>includes/Providers/ExternalGuardProvider.php</code></td>
+</tr>
+<tr>
+<td>Public AJAX search</td>
+<td><code>class-cpso-plugin.php</code> → <code>cpso_search_public_api()</code></td>
+</tr>
+<tr>
+<td>Agency AJAX search</td>
+<td><code>class-cpso-agency.php</code> → <code>cpso_search_guards_agency()</code></td>
+</tr>
+<tr>
+<td>Staff AJAX search</td>
+<td><code>class-cpso-staff.php</code> → <code>cpso_search_guards_staff()</code></td>
+</tr>
+<tr>
+<td>Frontend search JS</td>
+<td><code>public/js/cpso-public.js</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="guard-mapping">Guard Mapping<a class="headerlink" href="#guard-mapping" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>File</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Agency initiates mapping</td>
+<td><code>class-cpso-guard.php</code> → <code>cpso_process_map_guard_to_agency()</code></td>
+</tr>
+<tr>
+<td>Staff mapping request</td>
+<td><code>class-cpso-staff.php</code> → <code>cpso_process_request_staff_to_map_guard()</code></td>
+</tr>
+<tr>
+<td>Guard accept/decline</td>
+<td><code>class-cpso-guard.php</code> → <code>review_agency_mapping_request()</code></td>
+</tr>
+<tr>
+<td>Staff direct assign</td>
+<td><code>class-cpso-staff.php</code> → <code>handle_staff_assign_guard()</code></td>
+</tr>
+<tr>
+<td>Guard unassign</td>
+<td><code>class-cpso-guard.php</code> → <code>unassign_guard_from_agency()</code></td>
+</tr>
+<tr>
+<td>Guard mapping UI</td>
+<td><code>templates/guard/dashboard-my-mapping-requests.php</code></td>
+</tr>
+<tr>
+<td>Agency mapping UI</td>
+<td><code>templates/agency/dashboard-global-lookup-details.php</code></td>
+</tr>
+<tr>
+<td>Unassigned guards UI</td>
+<td><code>templates/staff/dashboard-unassigned-guards.php</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="reviews-ratings">Reviews &amp; Ratings<a class="headerlink" href="#reviews-ratings" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>File</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Review submission</td>
+<td><code>class-cpso-agency.php</code> (via <code>admin_post_cpso_agency_rate_guard</code>)</td>
+</tr>
+<tr>
+<td>Review flagging</td>
+<td><code>class-cpso-guard.php</code> (via <code>admin_post_cpso_guard_flag_review</code>)</td>
+</tr>
+<tr>
+<td>Review moderation</td>
+<td><code>class-cpso-staff.php</code></td>
+</tr>
+<tr>
+<td>Weighted scoring</td>
+<td><code>class-cpso-reviews.php</code></td>
+</tr>
+<tr>
+<td>Review emails</td>
+<td><code>class-cpso-reviews.php</code> → <code>send_review_notification_email()</code></td>
+</tr>
+<tr>
+<td>Quarterly cron reminder</td>
+<td><code>class-cpso-agency.php</code> → <code>cpso_rate_guard_email_notification()</code></td>
+</tr>
+<tr>
+<td>Agency rate form</td>
+<td><code>templates/agency/dashboard-rate-guard.php</code></td>
+</tr>
+<tr>
+<td>Guard ratings view</td>
+<td><code>templates/guard/dashboard-my-ratings.php</code></td>
+</tr>
+<tr>
+<td>Staff moderation</td>
+<td><code>templates/staff/dashboard-pending-reviews.php</code></td>
+</tr>
+<tr>
+<td>Rating breakdown partial</td>
+<td><code>templates/partials/guard-rating-breakdown.php</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="documents-certificates">Documents &amp; Certificates<a class="headerlink" href="#documents-certificates" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>File</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Guard upload (REST)</td>
+<td><code>class-cpso-guard.php</code> → <code>cpso_handle_guard_cert_request()</code></td>
+</tr>
+<tr>
+<td>Agency doc upload (REST)</td>
+<td><code>class-cpso-agency.php</code> → <code>cpso_handle_agency_docs_request()</code></td>
+</tr>
+<tr>
+<td>Agency cert upload (REST)</td>
+<td><code>class-cpso-agency.php</code> → <code>cpso_handle_agency_cert_request()</code></td>
+</tr>
+<tr>
+<td>Staff approve/reject</td>
+<td><code>class-cpso-staff.php</code> → <code>cpso_update_pending_certificate_status()</code></td>
+</tr>
+<tr>
+<td>Secure download</td>
+<td><code>includes/download-proxy.php</code></td>
+</tr>
+<tr>
+<td>Cloudinary upload</td>
+<td><code>class-cpso-plugin.php</code> (Cloudinary SDK)</td>
+</tr>
+<tr>
+<td>Guard upload UI</td>
+<td><code>templates/guard/guard-certs-dashboard.php</code></td>
+</tr>
+<tr>
+<td>Agency docs UI</td>
+<td><code>templates/agency/agency-documents-dashboard.php</code></td>
+</tr>
+<tr>
+<td>Agency certs UI</td>
+<td><code>templates/agency/agency-certs-dashboard.php</code></td>
+</tr>
+<tr>
+<td>Staff review queue</td>
+<td><code>templates/staff/dashboard-pending-certificates.php</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="messaging">Messaging<a class="headerlink" href="#messaging" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>File</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Send message (all roles)</td>
+<td><code>class-cpso-guard/agency/staff.php</code></td>
+</tr>
+<tr>
+<td>Fetch messages (all roles)</td>
+<td><code>class-cpso-guard/agency/staff.php</code></td>
+</tr>
+<tr>
+<td>Notification helper</td>
+<td><code>class-cpso-plugin.php</code> → <code>cpso_send_notification()</code></td>
+</tr>
+<tr>
+<td>Guard messages UI</td>
+<td><code>templates/guard/dashboard-messages.php</code></td>
+</tr>
+<tr>
+<td>Agency messages UI</td>
+<td><code>templates/agency/dashboard-messages.php</code></td>
+</tr>
+<tr>
+<td>Staff messages UI</td>
+<td><code>templates/staff/dashboard-messages.php</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="subscriptions">Subscriptions<a class="headerlink" href="#subscriptions" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>File</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PMPro field customization</td>
+<td><code>includes/class-cpso-pmpro-custom-fields.php</code></td>
+</tr>
+<tr>
+<td>Level ID settings</td>
+<td><code>includes/class-cpso-settings.php</code></td>
+</tr>
+<tr>
+<td>Agency access gate</td>
+<td><code>class-cpso-plugin.php</code> → <code>cpso_can_access_agency_features()</code></td>
+</tr>
+<tr>
+<td>PMPro content embed</td>
+<td><code>templates/dashboard-pmp-content.php</code></td>
+</tr>
+<tr>
+<td>Group member deactivation</td>
+<td><code>ct-theme/functions.php</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="guard-profile">Guard Profile<a class="headerlink" href="#guard-profile" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>File</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Guard profile update</td>
+<td><code>class-cpso-guard.php</code> → <code>handle_guard_profile_update()</code></td>
+</tr>
+<tr>
+<td>Agency profile update</td>
+<td><code>class-cpso-agency.php</code> → <code>handle_agency_profile_update()</code></td>
+</tr>
+<tr>
+<td>Staff profile update</td>
+<td><code>class-cpso-staff.php</code> → <code>handle_staff_profile_update()</code></td>
+</tr>
+<tr>
+<td>Work experience update</td>
+<td><code>class-cpso-guard.php</code> → <code>handle_guard_work_exp_update()</code></td>
+</tr>
+<tr>
+<td>Guard edit profile UI</td>
+<td><code>templates/guard/dashboard-edit-profile.php</code></td>
+</tr>
+<tr>
+<td>Agency edit profile UI</td>
+<td><code>templates/agency/dashboard-edit-profile.php</code></td>
+</tr>
+<tr>
+<td>User avatar helper</td>
+<td><code>class-cpso-plugin.php</code> → <code>cpso_get_user_avatar()</code></td>
+</tr>
+<tr>
+<td>Credential generation</td>
+<td><code>class-cpso-plugin.php</code> → <code>generate_guard_credentials()</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="theme-files-ct-theme">Theme Files (ct-theme)<a class="headerlink" href="#theme-files-ct-theme" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Feature</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>functions.php</code></td>
+<td>Guard CSV import admin, PMPro group deactivation, job redirect, application links</td>
+</tr>
+<tr>
+<td><code>assets/source/sass/core/_global.scss</code></td>
+<td>Dashboard layout, sidebar, tables, ratings, forms</td>
+</tr>
+<tr>
+<td><code>assets/source/sass/templates/page.scss</code></td>
+<td>Dashboard page-specific styles</td>
+</tr>
+<tr>
+<td><code>assets/source/js/global/script.js</code></td>
+<td>Dashboard sidebar hamburger toggle</td>
+</tr>
+<tr>
+<td><code>job_manager/job-dashboard.php</code></td>
+<td>WP Job Manager dashboard override</td>
+</tr>
+<tr>
+<td><code>job_manager/content-job_listing.php</code></td>
+<td>Job listing card override</td>
+</tr>
+<tr>
+<td><code>learndash/ld30/focus/masthead.php</code></td>
+<td>LearnDash focus mode header override</td>
+</tr>
+</tbody>
+</table>
+<h2 id="template-override-mechanism">Template Override Mechanism<a class="headerlink" href="#template-override-mechanism" title="Permanent link">&para;</a></h2>
+<p>Templates can be overridden from the theme without modifying the plugin:</p>
+<div class="highlight"><pre><span></span><code>wp-content/themes/ct-theme/cpso-security-plugin/templates/{slug}.php
+</code></pre></div>
+<p>The plugin checks for theme overrides via <code>cpso_get_template_part()</code> in <code>class-cpso-plugin.php</code>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "search.suggest", "search.highlight", "content.code.copy", "toc.integrate"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>
